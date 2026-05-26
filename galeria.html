@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería - Urban Style</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        .galeria-titulo {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2em;
+            margin: 30px 0 10px 0;
+        }
+
+        .galeria-subtitulo {
+            text-align: center;
+            color: #777;
+            margin-bottom: 30px;
+        }
+
+        .fila-fotos {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .fila-fotos img {
+            width: 250px;
+            height: 320px;
+            margin: 5px;
+            object-fit: cover;
+        }
+
+        header {
+            width: 100%;
+            text-align: center;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2em;
+            margin: 20px 0 10px 0;
+        }
+
+        header .menu {
+            height: auto;
+            padding: 10px 0 20px 0;
+        }
+
+        .foto-con-nombre {
+            display: inline-block;
+            margin: 5px;
+            text-align: center;
+        }
+
+        .foto-con-nombre img {
+            width: 250px;
+            height: 320px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .foto-con-nombre p {
+            margin-top: 6px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+        <div id="principal">
+
+            <header>
+                <nav class="menu">
+                    <h1>Urban Style</h1>
+                    <ul class="web">
+                        <li><a href="/index.html">INICIO</a></li>
+                        <li><a href="/blog.html">BLOG</a></li>
+                        <li><a href="/galeria.html">GALERIA</a></li>
+                        <li><a href="/video.html">VIDEOS</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <section>
+                <h2 class="galeria-titulo">Galería</h2>
+                <p class="galeria-subtitulo">Colección Urban Style</p>
+
+                <!-- Fila de arriba -->
+                <div class="fila-fotos">
+                    <div class="foto-con-nombre">
+                        <img src="/img/Pantalon Baggy Azul.jpg" alt="ropa 1">
+                        <p>Pantalón Baggy Azul</p>
+                    </div>
+                    <div class="foto-con-nombre">
+                        <img src="/img/Pantalon Vestin.jfif" alt="ropa 2">
+                        <p>Pantalón Vestin</p>
+                    </div>
+                    <div class="foto-con-nombre">
+                        <img src="/img/Polera Negra.jfif" alt="ropa 3">
+                        <p>Polera Negra</p>
+                    </div>
+                </div>
+
+                <!-- Fila de abajo -->
+                <div class="fila-fotos">
+                    <div class="foto-con-nombre">
+                        <img src="/img/Polo Slim Fit.jfif" alt="ropa 4">
+                        <p>Polo Slim Fit</p>
+                    </div>
+                    <div class="foto-con-nombre">
+                        <img src="/img/cardigan.jfif" alt="ropa 5">
+                        <p>Cardigan</p>
+                    </div>
+                    <div class="foto-con-nombre">
+                        <img src="/img/camisa.jfif" alt="ropa 6">
+                        <p>Camisa</p>
+                    </div>
+                </div>
+            </section>
+
+            <footer>
+                <nav class="menu">
+                    <ul class="redes">
+                        <li><a href="#"><i class="fa-brands fa-square-x-twitter"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-square-facebook"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-square-instagram"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-tiktok"></i></a></li>
+                    </ul>
+                </nav>
+            </footer>
+        </div>
+    </div>
+</body>
+
+</html>

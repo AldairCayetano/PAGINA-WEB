@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videos - Urban Style</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        .videos-titulo {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2em;
+            margin: 30px 0 10px 0;
+        }
+
+        .videos-subtitulo {
+            text-align: center;
+            color: #777;
+            margin-bottom: 30px;
+        }
+
+        .video-wrapper {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .video-wrapper iframe {
+            width: 720px;
+            height: 405px;
+        }
+
+        header {
+            width: 100%;
+            text-align: center;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2em;
+            margin: 20px 0 10px 0;
+        }
+
+        header .menu {
+            height: auto;
+            padding: 10px 0 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div id="principal">
+
+            <header>
+                <nav class="menu">
+                    <h1>Urban Style</h1>
+                    <ul class="web">
+                        <li><a href="/index.html">INICIO</a></li>
+                        <li><a href="/blog.html">BLOG</a></li>
+                        <li><a href="/galeria.html">GALERIA</a></li>
+                        <li><a href="/video.html">VIDEOS</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <section>
+                <h2 class="videos-titulo">Videos</h2>
+                <p class="videos-subtitulo">Lo mejor de Urban Style</p>
+
+                <!-- Video 1 -->
+                <div class="video-wrapper">
+                    <video width="720" height="405" controls>
+                        <source src="/videos/videoplayback.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <!-- Video 2 -->
+                <div class="video-wrapper">
+                    <video width="720" height="405" controls>
+                        <source src="/videos/videoplayback Strew.mp4" type="video/mp4">
+                </div>
+            </section>
+
+            <footer>
+                <nav class="menu">
+                    <ul class="redes">
+                        <li><a href="#"><i class="fa-brands fa-square-x-twitter"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-square-facebook"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-square-instagram"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-tiktok"></i></a></li>
+                    </ul>
+                </nav>
+            </footer>
+
+        </div>
+    </div>
+</body>
+</html>
