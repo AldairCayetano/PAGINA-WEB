@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -21,14 +22,12 @@
             margin-bottom: 30px;
         }
 
-        .video-wrapper {
-            text-align: center;
-            margin-bottom: 30px;
-        }
-
-        .video-wrapper iframe {
-            width: 720px;
-            height: 405px;
+        .videos-contenedor {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
         }
 
         header {
@@ -46,8 +45,19 @@
             height: auto;
             padding: 10px 0 20px 0;
         }
+
+        #principal {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        section {
+            flex: 1;
+        }
     </style>
 </head>
+
 <body>
     <div id="container">
         <div id="principal">
@@ -68,17 +78,20 @@
                 <h2 class="videos-titulo">Videos</h2>
                 <p class="videos-subtitulo">Lo mejor de Urban Style</p>
 
-                <!-- Video 1 -->
-                <div class="video-wrapper">
-                    <video width="720" height="405" controls>
-                        <source src="/videos/videoplayback.mp4" type="video/mp4">
-                    </video>
-                </div>
+                <div class="videos-contenedor">
+                    <!-- Video 1 -->
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/NeqpxQ1PLrc"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
 
-                <!-- Video 2 -->
-                <div class="video-wrapper">
-                    <video width="720" height="405" controls>
-                        <source src="/videos/videoplayback Strew.mp4" type="video/mp4">
+                    <!-- Video 2 -->
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/2q2unjqhTSU"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
                 </div>
             </section>
 
@@ -96,4 +109,5 @@
         </div>
     </div>
 </body>
+
 </html>
